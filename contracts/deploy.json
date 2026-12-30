@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "QuietTrust1383",
+      "args": {
+        "gd_": "${GOODDOLLAR}"
+      }
+    }
+  ]
+}
